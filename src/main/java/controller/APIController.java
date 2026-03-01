@@ -242,7 +242,7 @@ public class APIController {
             maxPuntos=puntosSlytherin;
             casa="SLYTHERIN";
         }
-        System.out.printf("Vaya, vaya, vaya... %s, sera mejor que seas... %s!!!!",nombre, casa);
+        System.out.printf("Vaya, vaya, vaya... %s, sera mejor que seas... %s!!!!\n",nombre, casa);
         System.out.println("Quieres conocer a otras personas de tu casa?");
         System.out.println("Aqui tienes tres ejemplos: ");
         List<Wizard> listaPersonajes=getPersonaje(casa.toLowerCase());
